@@ -1,1 +1,3 @@
 text
+lab2text
+lab2newtext
